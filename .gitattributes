@@ -1,0 +1,2 @@
+# build.sh needs Unix line endings, also in a Windows checkout.
+*.sh text eol=lf
